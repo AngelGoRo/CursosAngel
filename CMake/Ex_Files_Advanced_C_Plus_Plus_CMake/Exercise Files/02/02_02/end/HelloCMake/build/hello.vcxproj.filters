@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Proyectos\CMake\Ex_Files_Advanced_C_Plus_Plus_CMake\Exercise Files\02\02_02\end\HelloCMake\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Proyectos\CMake\Ex_Files_Advanced_C_Plus_Plus_CMake\Exercise Files\02\02_02\end\HelloCMake\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{3031A564-32AE-396B-BE2B-D95005E1F10D}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,10 @@
+^C:\PROYECTOS\CMAKE\EX_FILES_ADVANCED_C_PLUS_PLUS_CMAKE\EXERCISE FILES\03\03_01\BEGIN\IMAGELITE\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Proyectos/CMake/Ex_Files_Advanced_C_Plus_Plus_CMake/Exercise Files/03/03_01/begin/ImageLite" "-BC:/Proyectos/CMake/Ex_Files_Advanced_C_Plus_Plus_CMake/Exercise Files/03/03_01/begin/ImageLite/build" --check-stamp-file "C:/Proyectos/CMake/Ex_Files_Advanced_C_Plus_Plus_CMake/Exercise Files/03/03_01/begin/ImageLite/build/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

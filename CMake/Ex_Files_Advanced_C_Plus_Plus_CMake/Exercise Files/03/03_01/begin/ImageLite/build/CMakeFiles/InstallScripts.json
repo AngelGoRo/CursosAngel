@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Proyectos/CMake/Ex_Files_Advanced_C_Plus_Plus_CMake/Exercise Files/03/03_01/begin/ImageLite/build/cmake_install.cmake",
+		"C:/Proyectos/CMake/Ex_Files_Advanced_C_Plus_Plus_CMake/Exercise Files/03/03_01/begin/ImageLite/build/libs/core/cmake_install.cmake",
+		"C:/Proyectos/CMake/Ex_Files_Advanced_C_Plus_Plus_CMake/Exercise Files/03/03_01/begin/ImageLite/build/libs/filters/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

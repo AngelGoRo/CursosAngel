@@ -1,0 +1,92 @@
+setear un valor para el nombre de usuario a la hora de hacer commits y todo
+
+$ git config --global user.name "AngelGoRo"
+
+Lo mismo pero con el correo electrónico
+
+$ git config --global user.mail "gomezrochaangel@gmail.com"
+
+Para ver esta variables: 
+
+$ git config --list
+
+	diff.astextplain.textconv=astextplain
+	filter.lfs.clean=git-lfs clean -- %f
+	filter.lfs.smudge=git-lfs smudge -- %f
+	filter.lfs.process=git-lfs filter-process
+	filter.lfs.required=true
+	http.sslbackend=schannel
+	core.autocrlf=true
+	core.fscache=true
+	core.symlinks=false
+	pull.rebase=false
+	credential.helper=manager
+	credential.https://dev.azure.com.usehttppath=true
+	init.defaultbranch=master
+	user.name=AngelGoRo
+	user.mail=gomezrochaangel@gmail.com
+
+Para subir el contenido de una rama en la que nos encontramos (HEAD) a un repositorio:
+--------------------------------------------------------------------------------------
+Debemos colocar el head en la rama que queremos subir al repositorio, y con el comando push indicar el repositorio remoto que normalmente está representado por la palabra origin y dentro de este la rama a la que queremos hacer el push. De la siguiente forma:
+
+	git push origin master
+
+De esta forma cuando subamos el código se volcará directamenre en la rama master del repositorio, si queremos que se haga code review (pull request desde el repositorio) debemos envíar nuestro push a una rama que no sea la principal y así el responsable del repositorio podrá hacer el merge cuando corresponda.
+
+Volver a un estado anterior:
+----------------------------
+
+Si quisieramos devolver un archivo al estado en el que estaba despues de descargarlo, es decir revertir los cambios que hemos hecho en el podemos usar 
+
+	git checkout (nombre del archivo)
+
+	git restore (nombre del archivo) <<< recomendado
+
+Esto tiene que hacerse antes de hacer commit, obviamente y antes de hacer hacer git add para agregar el archivo al stage, si se hace después del add no funcionará y habrá que usar el commando siguiente para sacarlo del stage:
+	
+	git reset (archivo)
+
+
+Volver a un commit anterior:
+-----------------------------
+
+En lugar de hacer git checkout a un commit anterior, lo cual no crea una rama y supuestamente solo sirve para visualizar el codigo (aun que podríamos crear una rama después de haber modificado el código y sería una rama funcional) podemos usar el comando reset. Esto cambia el head al commit en cuestion, haciendo que el resto de la rama (lo que está mas adelante) se elimine.
+
+	git reset --mixed cb7cc68
+
+Este comando (--mixed) hace eso manteniendo los archivos que deberían ser eliminados por haber sido agregados posteriormente al commit. Los archivos quedarían fuera del stage, y para agregarlos deberíamos hacer un "git add (archivos)"
+
+	git reset --soft cb7cc68
+
+Este comando hace lo mismo que el anterior, pero en lugar de dejar los archivos "extra" fuera los integra directamente en el stage, de tal manera que en el proximo commit serán incluidos
+
+	git reset --hard cb7cc68
+
+Este comando también cambia el head de lugar eliminando los commits posteriores y ademas borra los archivos extra.
+
+Una opcion mucho mas segura es git revert, el cual crea un nuevo commit pero el nuevo commit tendrá toda la información del el commit anterior. La unica pega es que "ensucia" un poco el historial de commits, pero es mejor opción. Eso sí este comando elimina los archivos adicionales, conlo que se debe tener cuidado con eso.
+
+	git revert cb7cc68
+
+
+Crear tags de código:
+----------------------
+
+Cuando se hace un commit especialmente importante o que tiene una version estable, lo que se hace es crear tags que indican estos puntos en el histórico del control de versiones. Para crear un tag de la rama en la que estamos, se hace con el comando
+
+	git tag 
+
+Nos muestra los tags que tenemos disponibles en el repositorio local
+
+	git tag (nombre del tag)
+
+Crea un tag en el lugar donde nos encontremos, donde esté el Head
+
+	git tag -a (nombre del tag) (ID del commit)
+
+Crea un tag en el commit especificado
+
+	git tag -a (nombre del tag) (ID del commit) -m 'mensaje'
+
+Igual qeu antes pero es especifica el mensaje y no entramos a VIM

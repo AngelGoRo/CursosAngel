@@ -1,0 +1,10 @@
+^C:\PROYECTOS\CMAKE\EX_FILES_ADVANCED_C_PLUS_PLUS_CMAKE\EXERCISE FILES\02\02_02\END\HELLOCMAKE\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Proyectos/CMake/Ex_Files_Advanced_C_Plus_Plus_CMake/Exercise Files/02/02_02/end/HelloCMake" "-BC:/Proyectos/CMake/Ex_Files_Advanced_C_Plus_Plus_CMake/Exercise Files/02/02_02/end/HelloCMake/build" --check-stamp-file "C:/Proyectos/CMake/Ex_Files_Advanced_C_Plus_Plus_CMake/Exercise Files/02/02_02/end/HelloCMake/build/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

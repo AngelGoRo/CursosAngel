@@ -1,0 +1,8 @@
+C:/Proyectos/CMake/Ex_Files_Advanced_C_Plus_Plus_CMake/Exercise Files/03/03_01/begin/ImageLite/build/CMakeFiles/imagelite.dir
+C:/Proyectos/CMake/Ex_Files_Advanced_C_Plus_Plus_CMake/Exercise Files/03/03_01/begin/ImageLite/build/CMakeFiles/build_info.dir
+C:/Proyectos/CMake/Ex_Files_Advanced_C_Plus_Plus_CMake/Exercise Files/03/03_01/begin/ImageLite/build/CMakeFiles/run.dir
+C:/Proyectos/CMake/Ex_Files_Advanced_C_Plus_Plus_CMake/Exercise Files/03/03_01/begin/ImageLite/build/CMakeFiles/gray.dir
+C:/Proyectos/CMake/Ex_Files_Advanced_C_Plus_Plus_CMake/Exercise Files/03/03_01/begin/ImageLite/build/CMakeFiles/ALL_BUILD.dir
+C:/Proyectos/CMake/Ex_Files_Advanced_C_Plus_Plus_CMake/Exercise Files/03/03_01/begin/ImageLite/build/CMakeFiles/ZERO_CHECK.dir
+C:/Proyectos/CMake/Ex_Files_Advanced_C_Plus_Plus_CMake/Exercise Files/03/03_01/begin/ImageLite/build/libs/core/CMakeFiles/imagelite_core.dir
+C:/Proyectos/CMake/Ex_Files_Advanced_C_Plus_Plus_CMake/Exercise Files/03/03_01/begin/ImageLite/build/libs/filters/CMakeFiles/imagelite_filters.dir

@@ -1,0 +1,38 @@
+^C:\PROYECTOS\CMAKE\EX_FILES_ADVANCED_C_PLUS_PLUS_CMAKE\EXERCISE FILES\03\03_01\BEGIN\IMAGELITE\BUILD\CMAKEFILES\79022D5F0208A94CD14C8941A81B798F\BUILD_INFO.TXT.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E echo "imagelite Build Information:" > "C:/Proyectos/CMake/Ex_Files_Advanced_C_Plus_Plus_CMake/Exercise Files/03/03_01/begin/ImageLite/build/build_info.txt"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo "CMake Version: 4.1.1" >> "C:/Proyectos/CMake/Ex_Files_Advanced_C_Plus_Plus_CMake/Exercise Files/03/03_01/begin/ImageLite/build/build_info.txt"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo "C++ Compiler: MSVC 19.44.35214.0" >> "C:/Proyectos/CMake/Ex_Files_Advanced_C_Plus_Plus_CMake/Exercise Files/03/03_01/begin/ImageLite/build/build_info.txt"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo "System: Windows 10.0.26100" >> "C:/Proyectos/CMake/Ex_Files_Advanced_C_Plus_Plus_CMake/Exercise Files/03/03_01/begin/ImageLite/build/build_info.txt"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo "Proyect Version: 1.0.0 written in " >> "C:/Proyectos/CMake/Ex_Files_Advanced_C_Plus_Plus_CMake/Exercise Files/03/03_01/begin/ImageLite/build/build_info.txt"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo "Proyect Description: A lightweight image processing library and CLI tool" >> "C:/Proyectos/CMake/Ex_Files_Advanced_C_Plus_Plus_CMake/Exercise Files/03/03_01/begin/ImageLite/build/build_info.txt"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\PROYECTOS\CMAKE\EX_FILES_ADVANCED_C_PLUS_PLUS_CMAKE\EXERCISE FILES\03\03_01\BEGIN\IMAGELITE\BUILD\CMAKEFILES\C124736FB4C8FFF8AE4B961EDFFC5F13\BUILD_INFO.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\PROYECTOS\CMAKE\EX_FILES_ADVANCED_C_PLUS_PLUS_CMAKE\EXERCISE FILES\03\03_01\BEGIN\IMAGELITE\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Proyectos/CMake/Ex_Files_Advanced_C_Plus_Plus_CMake/Exercise Files/03/03_01/begin/ImageLite" "-BC:/Proyectos/CMake/Ex_Files_Advanced_C_Plus_Plus_CMake/Exercise Files/03/03_01/begin/ImageLite/build" --check-stamp-file "C:/Proyectos/CMake/Ex_Files_Advanced_C_Plus_Plus_CMake/Exercise Files/03/03_01/begin/ImageLite/build/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

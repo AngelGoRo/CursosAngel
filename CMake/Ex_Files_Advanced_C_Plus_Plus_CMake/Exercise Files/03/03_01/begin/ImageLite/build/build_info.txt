@@ -1,0 +1,6 @@
+imagelite Build Information:
+CMake Version: 4.1.1
+C++ Compiler: MSVC 19.44.35214.0
+System: Windows 10.0.26100
+Proyect Version: 1.0.0 written in 
+Proyect Description: A lightweight image processing library and CLI tool
